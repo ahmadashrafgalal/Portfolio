@@ -1,0 +1,90 @@
+.identity{display:flex;align-items:center;gap:8px}
+.dock{width:40px;height:42px}
+.sidekick{position:fixed;inset:0;z-index:12;pointer-events:none;overflow:hidden;visibility:hidden;--size:48px}
+.sidekick.ready{visibility:visible}
+.jumper{position:absolute;left:0;top:0;will-change:transform}
+.jumper{height:var(--size);width:calc(var(--size)*.79);margin-left:calc(var(--size)*-.395);margin-top:calc(-1*var(--size));transform-origin:50% 100%}
+.jumper svg{overflow:visible;display:block;width:100%;height:100%;filter:drop-shadow(0 1px 1px #130e2126)}
+[data-theme=dark] .jumper svg{filter:drop-shadow(0 0 1px #fff8)}
+.hello{font:italic bold 14px Georgia,serif;position:absolute;left:105%;top:0;color:var(--orange);opacity:0}
+.jumper .hand{transform-origin:23px -42px}
+.leg.left{transform-origin:-7px -24px}
+.leg.right{transform-origin:7px -24px}
+.arm.back{transform-origin:-11px -40px}
+.arm.front{transform-origin:11px -40px}
+.eyes{transform-origin:0 -60px}
+.face{transform-origin:0 -43px}
+@media(prefers-reduced-motion:no-preference){
+ .eyes{animation:blink 4s infinite}
+ .home .hand{animation:wave 4.2s ease-in-out infinite}
+ .home .face{animation:nod 4.2s ease-in-out infinite}
+ .home .hello{animation:greet 4.2s ease-in-out infinite}
+ .home .pose,.rest .pose{animation:breathe 2s ease-in-out infinite}
+ .rest .arm.front{transform:rotate(96deg)}
+ .rest .hand{transform:rotate(56deg)}
+}
+@keyframes blink{0%,42%,46%,100%{transform:scaleY(1)}44%{transform:scaleY(.05)}}
+@keyframes wave{0%,16%,32%,100%{transform:rotate(1deg)}8%,24%{transform:rotate(34deg)}40%,90%{transform:rotate(18deg)}}
+@keyframes greet{0%,52%,100%{opacity:0;transform:translateY(4px) scale(.8)}9%,39%{opacity:1;transform:translateY(-1px) rotate(8deg)}}
+@keyframes nod{0%,50%,100%{transform:rotate(0)}20%,31%{transform:rotate(-5deg)}}
+@keyframes breathe{50%{transform:scaleY(.98)}}
+@media(max-width:1100px){
+ .identity{gap:4px}
+ .dock{width:36px}
+ .bar .signature{width:96px}
+ .hello{display:none}
+}
+@media(max-width:760px){
+ .sidekick{--size:39px}
+ .dock{width:31px;height:38px}
+ .bar .signature{width:min(23vw,99px)}
+ .bar .actions{gap:4px}
+}
+@media(max-width:399px){
+ .bar{padding-left:12px}
+ .bar .contact-link{font-size:13px;padding:9px}
+ .bar .signature{width:21vw}
+}
+@media(max-width:355px){
+ .bar .actions button{width:34px;height:34px}
+ .bar .contact-link{font-size:12px;padding:9px 7px}
+ .bar .signature{width:19vw}
+ .identity{gap:1px}
+}
+@media print{.sidekick,.dock{display:none}}
+@media(min-width:385px) and (max-width:920px){
+ .hello{display:block;font-size:12px;left:112%}
+}
+@media(max-width:920px){
+ body:has(nav.open) .sidekick:not(.home){visibility:hidden}
+}
+@media(max-width:760px){
+ .content .skillrow,.content .degree,.content #work article{grid-template-columns:minmax(0,1fr)}
+}
+
+.chute{opacity:0;transform-origin:0 -48px}
+.remark{position:absolute;top:0;left:0;width:max-content;max-width:min(65vw,300px);
+ background:var(--ink);color:var(--paper);font:500 14px/1.35 "Segoe UI",sans-serif;
+ padding:8px 14px;border-radius:14px;box-shadow:0 4px 12px var(--shadow);opacity:0}
+.remark:before{content:"";position:absolute;left:-4px;top:calc(50% - 4px);width:9px;height:9px;
+ background:inherit;transform:rotate(45deg)}
+.remark.flip:before{left:auto;right:-4px}
+.remark.show{animation:comment 3.5s both}
+@keyframes comment{0%,100%{opacity:0}9%,88%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ :root{scroll-padding-top:158px}
+ .profile .hero,.content section[id]:not(#contact),.content section#work{padding-bottom:60px}
+ .position:not(:last-child){padding-bottom:58px!important}
+ .position+.position{border-top:1px solid var(--line);padding-top:20px!important}
+ #work article:not(:last-child){padding-bottom:56px}
+ .position+.position:not(:last-child):before{top:76px}
+}
+@media(max-width:760px){
+ .remark{font-size:12px;padding:7px 10px;max-width:74vw}
+}
+@media(max-width:760px) and (prefers-reduced-motion:no-preference){
+ :root{scroll-padding-top:126px}
+ .profile .hero,.content section[id]:not(#contact),.content section#work{padding-bottom:49px}
+ #work article:not(:last-child){padding-bottom:48px}
+ .position:not(:last-child){padding-bottom:48px!important}
+}

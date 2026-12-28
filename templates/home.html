@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+{{head}}
+<meta name="theme-color" content="#f6f3ec">
+<script>
+try { if(localStorage.getItem('appearance')==='dark') document.documentElement.dataset.theme='dark' } catch {}
+</script>
+
+<link rel="stylesheet" href="profile.css">
+<link rel="stylesheet" href="companion.css">
+<script defer src="companion.js"></script>
+</head>
+<body id="home" class="v1">
+<div class="dot-glow" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar">
+<div class="identity"><a class="signature" href="#home" aria-label="{{name}}, home"><svg viewBox="0 0 151 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="2.65">
+<path d="M3 43Q10 47 20 30C30 13 39 3 38 9L28 43M7 34Q19 29 45 27"/>
+<path d="M39 39C49 16 61 2 59 12Q58 18 43 32C60 17 53 35 55 36Q58 38 66 25L61 37C79 14 70 31 71 34Q86 15 81 33Q79 40 91 29"/>
+<path d="M104 25C97 18 85 34 90 37Q94 39 105 24Q99 40 107 35L114 29M125 24C119 20 108 34 113 36C120 40 136 3 139 6Q141 9 131 20Q118 42 132 35L146 27"/>
+</g><path d="M36 48Q84 38 134 42" stroke="var(--orange)" stroke-width="2.2"/></svg></a><span class="dock" aria-hidden="true"></span></div>
+
+<nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#stack">Tech stack</a><a href="#work">Projects</a><a href="#education">Education</a></nav>
+<div class="actions">
+<button id="theme" aria-label="Switch to dark mode">
+<svg viewBox="0 0 24 24" aria-hidden="true" class="moon"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button>
+<a class="contact-link" href="#contact">Let’s talk ↗</a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+</div>
+</div></header>
+<main class="wrap" id="main">
+<div class="profile"><section class="hero">
+<div class="intro">
+<div class="status"><i></i> {{location}} &nbsp; / &nbsp; <time data-zone="{{timezone}}"></time></div>
+{{intro}}
+<svg class="build" aria-hidden="true" viewBox="0 20 310 62">
+<g class="stations"><path d="M34 74h46M139 74h32M223 74h52"/><path class="arc" d="M57 66Q106 14 155 66Q202 14 249 66"/></g>
+<g class="traveller">
+ <g transform="scale(.78)"><g class="bounce">
+  <g class="brief">
+   <rect x="-14" y="-35" width="28" height="35" rx="4" fill="var(--surface)"/>
+   <rect x="-7" y="-38" width="14" height="6" rx="2" fill="var(--orange)"/>
+   <path d="M-3 -24h11m-11 8h11M-3 -8h8"/>
+   <path stroke-width="3.4" d="M-8 -24h.1M-8 -16h.1M-8 -8h.1"/>
+  </g>
+  <g class="code">
+   <rect x="-19" y="-31" width="38" height="31" rx="6" fill="var(--surface)"/>
+   <path d="m-9 -20-5 5 5 5m18-10 5 5-5 5M3 -23l-6 16"/>
+  </g>
+ </g>
+</g>
+</g><g transform="translate(249 70) scale(.78)">
+ <g class="app">
+  <rect x="-23" y="-35" width="46" height="35" rx="5" fill="var(--surface)"/>
+  <path class="toolbar" d="M-23 -26h46M-17 -30.5h.2m4 0h.2m4 0h.2"/>
+  <path class="check" d="m-7 -13 5 5 10-11" stroke-width="3.3" pathLength="1"/>
+ </g>
+ <path class="rays" d="m-31 -33-6-3m13-7-4-6m28 6v-8m24 8 4-6m3 16 6-3"/>
+</g>
+</svg></span></h2>
+</div>
+<p class="pitch">{{pitch}}</p>
+<div class="row"><a class="primary" href="#work">View projects ↓</a><a class="outline" href="{{cv}}" download>Download CV ⇩</a></div>
+<div class="social"><a href="{{github}}">GitHub ↗</a><a href="{{linkedin}}">LinkedIn ↗</a><a href="mailto:{{email}}">Email ↗</a></div>
+</div>
+<figure>
+<img src="images/ahmad-900.webp"
+     srcset="images/ahmad-160.webp 160w, images/ahmad-240.webp 240w,
+             images/ahmad-320.webp 320w, images/ahmad-448.webp 448w,
+             images/ahmad-576.webp 576w, images/ahmad-900.webp 900w,
+             images/ahmad-1350.webp 1350w"
+     sizes="(max-width: 760px) clamp(106px, 35vw, 190px), min(34.2vw, 441px)"
+     width="900" height="1200" alt="{{name}} in {{location}}" fetchpriority="high">
+</figure>
+</section>
+</div><div class="content">{{sections}}
+<section id="contact" data-say="{{contactLine}}"><h2>Let’s work together<span>.</span></h2>
+<p>{{message}}</p>
+<div class="row"><a class="email" href="mailto:{{email}}">{{email}} ↗</a><button id="copy" class="outline" aria-live="polite">Copy email</button><a class="whatsapp" href="{{whatsapp}}" aria-label="Message {{name}} on WhatsApp" title="Message {{name}} on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a></div>
+<div class="social"><a href="{{github}}">GitHub ↗</a><a href="{{linkedin}}">LinkedIn ↗</a><a href="#home">Back to top ↑</a></div></section>
+</div></main>
+<script>
+const $=s=>document.querySelector(s)
+const glow=$('.dot-glow')
+let mouseX=0, mouseY=0, glowFrame=0
+function paintGlow(){
+ glowFrame=0
+ glow.style.setProperty('--x',mouseX+'px')
+ glow.style.setProperty('--y',mouseY+'px')
+ glow.style.setProperty('--scroll',scrollY+'px')
+}
+function scheduleGlow(){
+ if(!glowFrame && glow.classList.contains('lit'))glowFrame=requestAnimationFrame(paintGlow)
+}
+function hideGlow(){glow.classList.remove('lit')}
+document.addEventListener('pointermove',event=>{
+ if(event.pointerType!=='mouse'){hideGlow();return}
+ mouseX=event.clientX
+ mouseY=event.clientY
+ glow.classList.add('lit')
+ scheduleGlow()
+},{passive:true})
+addEventListener('scroll',scheduleGlow,{passive:true})
+document.documentElement.addEventListener('pointerleave',hideGlow)
+addEventListener('blur',hideGlow)
+function setAppearance(dark){
+ document.documentElement.dataset.theme=dark?'dark':'light'
+ $('meta[name="theme-color"]').content=dark?'#15131d':'#f6f3ec'
+ const label=dark?'Switch to light mode':'Switch to dark mode'
+ $('#theme').title=label
+ $('#theme').setAttribute('aria-label',label)
+}
+setAppearance(document.documentElement.dataset.theme==='dark')
+$('#theme').onclick=()=>{
+ setAppearance(document.documentElement.dataset.theme!=='dark')
+ try{localStorage.setItem('appearance',document.documentElement.dataset.theme)}catch{}
+}
+const sections=[...document.querySelectorAll('.content section[id]')]
+function updateNavigation(){
+ const current=sections.filter(section=>section.getBoundingClientRect().top<=120).pop()
+ const active=window.scrollY+innerHeight>=document.documentElement.scrollHeight-2?'contact':current?.id
+ document.querySelectorAll('nav a,.contact-link').forEach(link=>{
+ if(link.hash==='#'+active)link.setAttribute('aria-current','location')
+ else link.removeAttribute('aria-current')
+ })
+}
+updateNavigation()
+addEventListener('scroll',updateNavigation,{passive:true})
+addEventListener('resize',updateNavigation)
+document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false)})
+document.addEventListener('focusin',e=>{if(!e.target.closest('header'))menu(false)})
+function tick(){$('time').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:document.querySelector('time').dataset.zone,hour:'2-digit',minute:'2-digit'})}
+tick()
+setInterval(tick,10000)
+function menu(open){
+ $('#menu').setAttribute('aria-expanded',open)
+ $('#menu path').setAttribute('d',open?'M5 5l14 14M5 19 19 5':'M3 8h18M3 16h18')
+ $('nav').classList.toggle('open',open)
+}
+$('#menu').onclick=()=>{menu(!$('nav').classList.contains('open'));if($('nav').classList.contains('open'))$('nav a').focus()}
+$('header').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('nav').classList.contains('open')){menu(false);$('#menu').focus()}})
+$('#copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('.email').href.slice(7));$('#copy').textContent='Copied ✓'}
+ catch{$('#copy').textContent='Select email to copy'}
+}
+</script>
+<div class="sidekick" aria-hidden="true">
+  <div class="remark"></div>
+  <div class="jumper">
+    <svg viewBox="-36 -90 72 91" fill="none" stroke="#281c23" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+      <g class="chute">
+        <path d="M-67-137L-26-47M-23-137L-26-47M23-137L26-47M67-137L26-47" stroke="var(--ink)" stroke-width="1.9"/>
+        <path fill="#ec7132" d="M-68-134C-65-212 65-212 68-134Q45-151 23-134Q0-151-23-134Q-45-151-68-134Z"/>
+        <path fill="#fff0ca" d="M-23-134C-23-213 23-213 23-134Q0-151-23-134Z"/>
+        <path d="M-48-154Q-41-170-25-175" stroke="#ffb578" stroke-width="5"/>
+      </g>
+      <g class="pose">
+        <g class="leg left">
+          <path fill="#344258" d="M-12-26H0l-3 21h-10Z"/>
+          <path fill="#fff7e8" d="M-13-9h10l1 8h-18q-1-6 7-8Z"/><path d="M-18-4h15" stroke="#b8aca2"/>
+        </g>
+        <g class="leg right">
+          <path fill="#3f5068" d="M-1-26h13L13-5H3Z"/>
+          <path fill="#fff7e8" d="M3-9h10q8 2 7 8H2Z"/><path d="M4-4h14" stroke="#b8aca2"/>
+        </g>
+        <g class="arm back">
+          <path fill="#f1a67b" d="M-23-29q-4 9 3 9t5-9Z"/>
+          <path fill="#d96429" d="M-10-44q-13 2-14 17l9 2 8-12Z"/>
+        </g>
+        <g class="arm front">
+          <path fill="#f98739" d="M10-44q6 3 9-2l7 6q-4 12-16 8Z"/>
+          <g class="hand">
+            <path fill="#f98739" d="M17-42l2-12h9l-1 14-6 4Z"/>
+            <path fill="#ffc097" stroke-width="1.8" d="M20-54q-7-9-3-9l3 2-1-7q1-3 3-1l1 6 1-8q2-2 3 1v7l2-5q3-2 3 2l-2 9-3 4Z"/>
+            <path d="M19-52l9 1" stroke="#ffe4b3"/>
+          </g>
+        </g>
+        <path d="M-14-42l8-5H7l7 6 2 19q-16 4-32 0Z" fill="#ed772f"/>
+        <path d="M-7-45 0-32l7-13" fill="#fff1ce"/>
+        <path d="M-11-43l1 5 10 6 10-6 1-5M0-32v11" stroke="#803e28" stroke-width="1.7"/>
+        <path d="M-11-27l4-3M7-30l4 3M-1-30v7" stroke="#ffce88" stroke-width="1.6"/>
+        <g class="face">
+          <path fill="#f3a47a" d="M-16-65q-11-3-6 8l7 3m31-11q11-3 6 8l-7 3"/>
+          <path fill="#ffc59e" d="M-19-69q1-16 20-15t18 18l-1 12Q16-43 0-42q-15-1-18-12Z"/>
+          <path fill="#302328" d="M-19-61q-5-5-3-15l-3-4 9-1q5-9 19-5l5-3 1 3q14 0 12 17l-3 7-3-10Q3-69-7-74l-8 3Z"/>
+          <path stroke="#745349" stroke-width="2.8" d="M-15-79q6-5 15-4m5 1 7 1"/>
+          <path d="M-14-67q5-3 9-1m10 0q5-2 9 1"/>
+          <path stroke="#e28669" d="M-14-54h4m20 0h4"/>
+          <g class="eyes" fill="#261d25" stroke="none">
+            <ellipse cx="-8" cy="-60" rx="2.4" ry="3.4"/><ellipse cx="9" cy="-60" rx="2.4" ry="3.4"/>
+          </g>
+          <g stroke-width="2.1">
+            <circle cx="-10" cy="-60" r="7.9"/><circle cx="10" cy="-60" r="7.9"/><path d="M-2-61h4m-23-2 3 1m36 0 3-1"/>
+          </g>
+          <path stroke="#fff" d="M-15-62l2-2m18 2 2-2" stroke-width="1.6"/>
+          <path d="M-4-50q4 4 9-1" stroke-width="1.8"/>
+        </g>
+      </g>
+    </svg>
+    <span class="hello">Hi!</span>
+  </div>
+</div>
+</body></html>
+
