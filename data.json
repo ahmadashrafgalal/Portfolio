@@ -145,7 +145,8 @@
         "Combined both sources into a single profile so a language model could recommend internships based on the student’s skills and practical work.",
         "Developed mock interviews and candidate evaluations using retrieval-augmented generation (RAG). The system retrieves relevant material to guide the interview and assess the student’s answers.",
         "Our graduation project earned 100% (A+) and was selected for presentation to the president of Beni-Suef University."
-      ]
+      ],
+      "logo": "images/forsaty.jpg"
     },
     {
       "id": "support",
@@ -165,7 +166,8 @@
         "Connected the Facebook Graph API to a FastAPI service so the assistant could receive questions and reply in the same conversation or comment thread.",
         "Used pgvector in PostgreSQL to search the support knowledge base for passages relevant to each question.",
         "Passed the question and retrieved passages to Gemini so it could draft a reply using the company’s own support material."
-      ]
+      ],
+      "logo": "images/support.svg"
     },
     {
       "id": "study",
@@ -182,7 +184,8 @@
         "Built the study assistant with Django and used n8n to automate the steps in a study session.",
         "Connected a language model to the student’s course material so they could ask for an explanation of a topic in their notes.",
         "Added quiz generation using the same material, giving students a way to check their understanding after reviewing a topic."
-      ]
+      ],
+      "logo": "images/study.svg"
     }
   ],
   "education": [

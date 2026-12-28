@@ -84,10 +84,13 @@ def position(j):
 
 
 def project(p):
+    badge = ""
+    if p.get("logo"):
+        badge = f'<span class="project-mark"><img src="{e(p["logo"])}" alt=""></span>'
     highlights = "".join(f"<li>{e(line)}</li>" for line in p["highlights"])
     tech = "".join(f"<span>{e(t)}</span>" for t in p["technologies"])
     return f"""<article id="{e(p['id'])}" data-say="{e(p.get('message',''))}">
-<div><small>{e(p['period'])}</small><h3>{e(p['name'])}</h3></div>
+<div class="project-heading">{badge}<div><small>{e(p['period'])}</small><h3>{e(p['name'])}</h3></div></div>
 <div><p>{e(p['summary'])}</p><ul>{highlights}</ul>
 <div class="tags">{tech}</div></div></article>"""
 
@@ -135,6 +138,7 @@ def build():
     assets = ["404.html", "CNAME", ".nojekyll", "robots.txt", "sitemap.xml", "mark.svg",
               "profile.css", "companion.css", "companion.js", d["profile"]["cv"]]
     assets.extend(j["logo"] for j in d["experience"] if j.get("logo"))
+    assets.extend(p["logo"] for p in d["projects"] if p.get("logo"))
     assets.extend(f"images/ahmad-{w}.webp" for w in (160, 240, 320, 448, 576, 900, 1350))
     assets.append("images/share.jpg")
     for file in assets[9:]:

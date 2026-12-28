@@ -10,7 +10,7 @@
 try { if(localStorage.getItem('appearance')==='dark') document.documentElement.dataset.theme='dark' } catch {}
 </script>
 
-<link rel="stylesheet" href="profile.css">
+<link rel="stylesheet" href="profile.css?v=2">
 <link rel="stylesheet" href="companion.css">
 <script defer src="companion.js"></script>
 </head>
@@ -208,5 +208,16 @@ $('#copy').onclick=async()=>{
     <span class="hello">Hi!</span>
   </div>
 </div>
+<script>
+if('IntersectionObserver' in window){
+ const reveal=new IntersectionObserver(entries=>{
+  for(const item of entries) if(item.isIntersecting){
+   item.target.classList.add('arrived')
+   reveal.unobserve(item.target)
+  }
+ },{threshold:0})
+ document.querySelectorAll('.content section>h2').forEach(h=>reveal.observe(h))
+}
+</script>
 </body></html>
 
