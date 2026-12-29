@@ -35,8 +35,11 @@ def head(d):
             break
     if d["education"]:
         person["alumniOf"] = {"@type": "CollegeOrUniversity", "name": d["education"][0]["institution"]}
+    website = {"@type": "WebSite", "@id": BASE+"#site", "name": p["name"], "url": BASE, "inLanguage": "en"}
+    if info.get("alternateName"):
+        website["alternateName"] = info["alternateName"]
     schema = {"@graph": [
-        {"@type": "WebSite", "@id": BASE+"#site", "name": p["name"], "url": BASE, "inLanguage": "en"},
+        website,
         {"@type": "ProfilePage", "@id": BASE+"#profile", "url": BASE, "name": info["title"],
          "description": info["description"], "inLanguage": "en", "isPartOf": {"@id": BASE+"#site"},
          "mainEntity": person}]}
@@ -140,7 +143,7 @@ def build():
     assets.extend(j["logo"] for j in d["experience"] if j.get("logo"))
     assets.extend(p["logo"] for p in d["projects"] if p.get("logo"))
     assets.extend(f"images/ahmad-{w}.webp" for w in (160, 240, 320, 448, 576, 900, 1350))
-    assets.append("images/share.jpg")
+    assets.extend(["images/share.jpg", "favicon.png"])
     for file in assets[9:]:
         if not re.fullmatch(r"(images/)?[\w .-]+\.(pdf|svg|png|jpe?g|webp)", file):
             raise ValueError(f"Invalid asset path: {file}")
