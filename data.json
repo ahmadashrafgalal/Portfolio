@@ -10,13 +10,17 @@
       "to",
       "“It works.”"
     ],
-    "pitch": "I bring business ideas to life through scalable backend systems and applied AI.",
-    "cv": "Ahmad_Ashraf_Galal_Master_CV.pdf"
+    "pitch": "I build backend services for payments and subscriptions, and AI applications that help people find answers in their own data.",
+    "cv": "Ahmad_Ashraf_Galal_CV_2027.pdf",
+    "languages": {
+      "Arabic": "Native",
+      "English": "Very good"
+    }
   },
   "about": [
-    "I’m Ahmad Ashraf Galal, a backend and AI engineer based in Cairo. At neQabty, I work on what happens when someone pays for a subscription, requests a refund or checks a wallet balance.",
-    "I like the questions behind those everyday actions. What should the ledger record when a payment is reversed? What information does a support assistant need before it can give a useful answer?",
-    "At Mastery IT, I built a chatbot that searches for relevant information before replying to customers. I also led the team behind Forsaty, an internship platform that uses CVs and GitHub profiles to recommend openings and lets students practise with mock interviews."
+    "I’m Ahmad Ashraf Galal, a backend and AI engineer based in Cairo. At neQabty, I build the services behind subscriptions, payments, refunds and digital wallets.",
+    "I like working on the details that make a service reliable. When a payment is refunded, how should the ledger reflect it? When someone asks a support bot a question, which parts of the knowledge base should shape the answer?",
+    "At Mastery IT, I built a support assistant that retrieves relevant information before replying on Facebook. I also led Forsaty, a graduation project that uses CVs and GitHub profiles to recommend internships and helps students prepare through mock interviews."
   ],
   "experience": [
     {
@@ -27,10 +31,10 @@
       "start": "Jul 2026",
       "end": "Present",
       "responsibilities": [
-        "Build REST APIs for subscriptions and payments using Django REST Framework, with business rules and transaction records in PostgreSQL.",
-        "Integrate payment gateways and implement the logic for processing transactions and issuing refunds.",
-        "Develop wallet operations and the ledger entries that record changes to balances.",
-        "Run background tasks with Celery and Redis, and use Docker for local development."
+        "Build and maintain production REST APIs for neQabty applications using Django, Django REST Framework and PostgreSQL.",
+        "Integrate payment gateways and handle subscription payments, transaction records and refunds.",
+        "Implement wallet operations and ledger entries to track changes in balances.",
+        "Automate background workflows with Celery and Redis and package services with Docker."
       ],
       "technologies": [
         "Python",
@@ -48,7 +52,7 @@
       "website": "https://masteryit.com/",
       "logo": "mastery.png",
       "role": "Backend & AI Engineer · Contract",
-      "start": "Jan",
+      "start": "Jan 2026",
       "end": "Mar 2026",
       "responsibilities": [
         "Built a customer support assistant that handled private Messenger conversations and public Facebook comments.",
@@ -57,8 +61,8 @@
       ],
       "technologies": [
         "FastAPI",
-        "Graph API",
-        "Gemini",
+        "Facebook Graph API",
+        "Gemini API",
         "PostgreSQL",
         "pgvector",
         "RAG"
@@ -70,7 +74,7 @@
       "website": "https://www.mo-hr.com/en/About/Index",
       "logo": "mohr.svg",
       "role": "AI Engineer Intern",
-      "start": "Jul",
+      "start": "Jul 2025",
       "end": "Sep 2025",
       "responsibilities": [
         "Developed chatbots for HR teams and integrated them with existing databases.",
@@ -83,7 +87,7 @@
         "HR analytics",
         "Database integration"
       ],
-      "message": "My first AI internship!"
+      "message": "My AI internship at MOHR."
     }
   ],
   "stack": {
@@ -92,15 +96,17 @@
       "Django",
       "DRF",
       "FastAPI",
-      ".NET Core",
-      "Graph API",
+      "REST APIs",
+      "ASP.NET Core",
+      "Facebook Graph API",
       "Webhooks"
     ],
     "Generative AI": [
+      "LLMs",
+      "RAG",
       "LangChain",
-      "Gemini",
-      "OpenAI API",
-      "RAG"
+      "Gemini API",
+      "OpenAI API"
     ],
     "Data & search": [
       "PostgreSQL",
@@ -110,6 +116,8 @@
       "ChromaDB"
     ],
     "Machine learning": [
+      "Deep learning",
+      "Computer vision",
       "TensorFlow",
       "scikit-learn",
       "OpenCV"
@@ -121,7 +129,6 @@
     ],
     "Development": [
       "Git",
-      "GitHub",
       "Docker"
     ]
   },
@@ -130,9 +137,10 @@
       "id": "forsaty",
       "name": "Forsaty",
       "period": "Team lead · May 2026",
-      "summary": "I led the team behind Forsaty, a platform that connects students with employers through their universities and helps them prepare for internship interviews.",
+      "summary": "I led the team behind Forsaty, an internship platform connecting students, universities and employers. We earned an A+ for our graduation project.",
       "technologies": [
         "FastAPI",
+        "RAG",
         "LangChain",
         "FAISS",
         "ChromaDB",
@@ -141,10 +149,9 @@
       ],
       "message": "Meet Forsaty!",
       "highlights": [
-        "Built FastAPI services to extract skills and experience from a student’s CV and analyze their GitHub projects.",
-        "Combined both sources into a single profile so a language model could recommend internships based on the student’s skills and practical work.",
-        "Developed mock interviews and candidate evaluations using retrieval-augmented generation (RAG). The system retrieves relevant material to guide the interview and assess the student’s answers.",
-        "Our graduation project earned 100% (A+) and was selected for presentation to the president of Beni-Suef University."
+        "Built backend services with FastAPI, ASP.NET Core and SQL Server to support the internship platform.",
+        "Combined CV parsing and GitHub analysis to build candidate profiles and generate personalized internship recommendations with a language model.",
+        "Implemented mock interviews and candidate ranking using retrieval-augmented generation (RAG), LangChain, FAISS and ChromaDB."
       ],
       "logo": "images/forsaty.jpg"
     },
@@ -156,9 +163,9 @@
       "technologies": [
         "FastAPI",
         "Facebook Graph API",
+        "Gemini API",
         "PostgreSQL",
         "pgvector",
-        "Gemini",
         "RAG"
       ],
       "message": "From questions to answers.",
@@ -173,7 +180,7 @@
       "id": "study",
       "name": "AI Study Mate",
       "period": "Education · Jun 2025",
-      "summary": "I built AI Study Mate so students could go from asking questions about their course files to testing what they learned.",
+      "summary": "I built AI Study Mate so students can ask questions about uploaded study materials and test their understanding with AI-generated quizzes.",
       "technologies": [
         "Django",
         "n8n",
@@ -181,9 +188,8 @@
       ],
       "message": "Let’s turn notes into quizzes.",
       "highlights": [
-        "Built the study assistant with Django and used n8n to automate the steps in a study session.",
-        "Connected a language model to the student’s course material so they could ask for an explanation of a topic in their notes.",
-        "Added quiz generation using the same material, giving students a way to check their understanding after reviewing a topic."
+        "Built the assistant in Django and connected a language model so students could explore topics in their course files.",
+        "Automated the study and quiz generation workflows with n8n."
       ],
       "logo": "images/study.svg"
     }
@@ -194,15 +200,17 @@
       "period": "2022 — 2026",
       "degree": "B.Sc. in Computer Science & Artificial Intelligence",
       "details": [
-        "I graduated **4th in the Computer Science Department** with a GPA of **3.61/4.00** (Excellent).",
-        "I led the Forsaty team. Our graduation project earned **100% (A+)** and was selected for presentation to the university president."
+        "I ranked **4th in the Computer Science Department** with a GPA of **3.61/4.0** (Excellent).",
+        "I led the Forsaty team and earned an **A+** for our graduation project."
       ]
     },
     {
       "institution": "Digital Egypt Pioneers Initiative",
       "period": "Jun — Dec 2025",
       "degree": "Generative AI training · DEPI",
-      "details": []
+      "details": [
+        "I completed intensive, project-based training in large language model applications, natural language processing, machine learning and computer vision."
+      ]
     }
   ],
   "contact": {
@@ -218,11 +226,15 @@
     "description": "Ahmad Ashraf Galal builds Python APIs for payments at neQabty and AI tools for internship matching and customer support. Explore his work and contact him.",
     "topics": [
       "Python",
-      "Django",
+      "Django REST Framework",
       "FastAPI",
       "PostgreSQL",
+      "Payment systems",
+      "Large language models",
       "Retrieval-Augmented Generation",
-      "Payment systems"
+      "Vector search",
+      "Machine learning",
+      "Computer vision"
     ]
   },
   "messages": {

@@ -27,6 +27,8 @@ def head(d):
     person.update(image=BASE+"images/ahmad-900.webp", jobTitle=p["role"],
                   workLocation={"@type": "City", "name": p["location"]},
                   knowsAbout=info["topics"], sameAs=[contact["github"], contact["linkedin"]])
+    if p.get("languages"):
+        person["knowsLanguage"] = list(p["languages"])
     for job in d["experience"]:
         if job["end"].lower() == "present":
             person["worksFor"] = {"@type": "Organization", "name": job["company"]}
@@ -115,6 +117,10 @@ def sections(d):
             details = details.replace("Forsaty", '<a href="#forsaty">Forsaty</a>')
         degrees += f"""<div class="degree"><small>{e(item['period'])}</small><div>
 <h3>{e(item['institution'])}</h3><b>{e(item['degree'])}</b>{details}</div></div>"""
+    languages = d["profile"].get("languages", {})
+    if languages:
+        labels = "".join(f"<span>{e(name)} · {e(level)}</span>" for name, level in languages.items())
+        degrees += f'<div class="skillrow"><h3>Languages</h3><div class="tags">{labels}</div></div>'
     return (section("about", "About me", "<div>"+paragraphs(d["about"])+"</div>")
             + section("experience", "Experience", f'<div class="career">{jobs}</div>')
             + section("stack", "Tech stack", stack)
