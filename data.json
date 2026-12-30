@@ -10,7 +10,7 @@
       "to",
       "“It works.”"
     ],
-    "pitch": "I build Python APIs for payments, subscriptions and digital wallets, and connect AI applications to the data they need.",
+    "pitch": "I build Python APIs for payments and subscriptions, and AI tools that help people find internships and get answers to support questions.",
     "cv": "Ahmad_Ashraf_Galal_CV.pdf",
     "languages": {
       "Arabic": "Native",
@@ -18,8 +18,8 @@
     }
   },
   "about": [
-    "I’m Ahmad Ashraf Galal, a Backend & AI Engineer based in Cairo. At neQabty, I build the APIs behind subscription payments, refunds and digital wallets using Django REST Framework and PostgreSQL.",
-    "Take a refund. A customer sees a balance change. On the backend, I work on the payment gateway integration, the transaction record and the ledger entries that explain where the money went. I enjoy making that path easy to trace.",
+    "I’m Ahmad Ashraf Galal, a Backend & AI Engineer based in Cairo. At neQabty, I build APIs for subscriptions, payments and refunds with Django REST Framework and PostgreSQL.",
+    "I like starting with a question about the people using a product. How can students show what they can do before they land their first job? I led the team behind Forsaty, where we used CVs and GitHub projects to match students with internships.",
     "I also build services that put language models to work. At Mastery IT, I connected Facebook Messenger to a FastAPI service that searches a support knowledge base with pgvector before Gemini drafts a reply."
   ],
   "experience": [
@@ -33,7 +33,6 @@
       "responsibilities": [
         "Build and maintain production REST APIs for subscriptions and payments using Django REST Framework and PostgreSQL.",
         "Integrate payment gateways to process transactions and issue refunds.",
-        "Implement wallet operations and ledger entries that track how each transaction changes an account balance.",
         "Use Celery and Redis to run automated tasks in the background and Docker to package the services."
       ],
       "technologies": [
@@ -223,7 +222,7 @@
   "seo": {
     "alternateName": "Ahmad Ashraf",
     "title": "Ahmad Ashraf Galal | Backend & AI Engineer in Cairo",
-    "description": "Ahmad Ashraf Galal builds Python APIs for payments and digital wallets at neQabty. Explore his work with Django, PostgreSQL, FastAPI and applied AI.",
+    "description": "Ahmad Ashraf Galal is a Backend & AI Engineer in Cairo building Python APIs for payments and subscriptions, AI assistants and internship matching tools.",
     "topics": [
       "Python",
       "Django REST Framework",
