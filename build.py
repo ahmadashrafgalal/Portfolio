@@ -27,6 +27,10 @@ def head(d):
     person.update(image=BASE+"images/ahmad-900.webp", jobTitle=p["role"],
                   workLocation={"@type": "City", "name": p["location"]},
                   knowsAbout=info["topics"], sameAs=[contact["github"], contact["linkedin"]])
+    aliases = ([info["alternateName"]] if info.get("alternateName") else []) + info.get("personAliases", [])
+    if aliases:
+        person["alternateName"] = aliases
+    person["description"] = p["pitch"]
     if p.get("languages"):
         person["knowsLanguage"] = list(p["languages"])
     for job in d["experience"]:
@@ -38,6 +42,7 @@ def head(d):
     if d["education"]:
         person["alumniOf"] = {"@type": "CollegeOrUniversity", "name": d["education"][0]["institution"]}
     website = {"@type": "WebSite", "@id": BASE+"#site", "name": p["name"], "url": BASE, "inLanguage": "en"}
+    website["publisher"] = {"@id": person["@id"]}
     if info.get("alternateName"):
         website["alternateName"] = info["alternateName"]
     schema = {"@graph": [

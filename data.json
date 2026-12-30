@@ -18,7 +18,7 @@
     }
   },
   "about": [
-    "I’m Ahmad Ashraf Galal, a Backend & AI Engineer based in Cairo. At neQabty, I build APIs for subscriptions, payments and refunds with Django REST Framework and PostgreSQL.",
+    "I’m Ahmad Ashraf, a Backend & AI Engineer based in Cairo. At neQabty, I build Python APIs for subscriptions, payments and refunds with Django REST Framework and PostgreSQL.",
     "I like starting with a question about the people using a product. How can students show what they can do before they land their first job? I led the team behind Forsaty, where we used CVs and GitHub projects to match students with internships.",
     "I also build services that put language models to work. At Mastery IT, I connected Facebook Messenger to a FastAPI service that searches a support knowledge base with pgvector before Gemini drafts a reply."
   ],
@@ -96,7 +96,6 @@
       "DRF",
       "FastAPI",
       "REST APIs",
-      "ASP.NET Core",
       "Facebook Graph API",
       "Webhooks"
     ],
@@ -143,12 +142,11 @@
         "LangChain",
         "FAISS",
         "ChromaDB",
-        "ASP.NET Core",
         "SQL Server"
       ],
       "message": "Meet Forsaty!",
       "highlights": [
-        "Developed backend services with FastAPI, ASP.NET Core and SQL Server to support student profiles and internship matching.",
+        "Built backend services with FastAPI and SQL Server to support student profiles and internship matching.",
         "Combined CV parsing and GitHub analysis to build candidate profiles and generate personalized internship recommendations with a language model.",
         "Implemented mock interviews and candidate ranking using retrieval-augmented generation (RAG), LangChain, FAISS and ChromaDB."
       ],
@@ -222,8 +220,10 @@
   "seo": {
     "alternateName": "Ahmad Ashraf",
     "title": "Ahmad Ashraf Galal | Backend & AI Engineer in Cairo",
-    "description": "Ahmad Ashraf Galal is a Backend & AI Engineer in Cairo building Python APIs for payments and subscriptions, AI assistants and internship matching tools.",
+    "description": "Ahmad Ashraf Galal is a Backend & AI Engineer in Cairo, Egypt. Explore his Python work with Django, FastAPI, payment systems and AI assistants.",
     "topics": [
+      "Backend development",
+      "Artificial intelligence",
       "Python",
       "Django REST Framework",
       "FastAPI",
@@ -234,6 +234,10 @@
       "Vector search",
       "Machine learning",
       "Computer vision"
+    ],
+    "personAliases": [
+      "أحمد أشرف جلال",
+      "أحمد أشرف"
     ]
   },
   "messages": {
