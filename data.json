@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Ahmad Ashraf Galal",
-    "role": "Backend & AI Engineer",
+    "role": "Python Backend Engineer",
     "location": "Cairo, Egypt",
     "timezone": "Africa/Cairo",
     "tagline": [
@@ -10,17 +10,17 @@
       "to",
       "“It works.”"
     ],
-    "pitch": "I build backend services for payments and subscriptions, and AI applications that help people find answers in their own data.",
-    "cv": "Ahmad_Ashraf_Galal_CV_2027.pdf",
+    "pitch": "I build Python APIs for payments, subscriptions and digital wallets, and connect AI applications to the data they need.",
+    "cv": "Ahmad_Ashraf_Galal_CV.pdf",
     "languages": {
       "Arabic": "Native",
       "English": "Very good"
     }
   },
   "about": [
-    "I’m Ahmad Ashraf Galal, a backend and AI engineer based in Cairo. At neQabty, I build the services behind subscriptions, payments, refunds and digital wallets.",
-    "I like working on the details that make a service reliable. When a payment is refunded, how should the ledger reflect it? When someone asks a support bot a question, which parts of the knowledge base should shape the answer?",
-    "At Mastery IT, I built a support assistant that retrieves relevant information before replying on Facebook. I also led Forsaty, a graduation project that uses CVs and GitHub profiles to recommend internships and helps students prepare through mock interviews."
+    "I’m Ahmad Ashraf Galal, a Python backend engineer based in Cairo. At neQabty, I build the APIs behind subscription payments, refunds and digital wallets using Django REST Framework and PostgreSQL.",
+    "Take a refund. A customer sees a balance change. On the backend, I work on the payment gateway integration, the transaction record and the ledger entries that explain where the money went. I enjoy making that path easy to trace.",
+    "I also build services that put language models to work. At Mastery IT, I connected Facebook Messenger to a FastAPI service that searches a support knowledge base with pgvector before Gemini drafts a reply."
   ],
   "experience": [
     {
@@ -31,10 +31,10 @@
       "start": "Jul 2026",
       "end": "Present",
       "responsibilities": [
-        "Build and maintain production REST APIs for neQabty applications using Django, Django REST Framework and PostgreSQL.",
-        "Integrate payment gateways and handle subscription payments, transaction records and refunds.",
-        "Implement wallet operations and ledger entries to track changes in balances.",
-        "Automate background workflows with Celery and Redis and package services with Docker."
+        "Build and maintain production REST APIs for subscriptions and payments using Django REST Framework and PostgreSQL.",
+        "Integrate payment gateways to process transactions and issue refunds.",
+        "Implement wallet operations and ledger entries that track how each transaction changes an account balance.",
+        "Use Celery and Redis to run automated tasks in the background and Docker to package the services."
       ],
       "technologies": [
         "Python",
@@ -55,9 +55,9 @@
       "start": "Jan 2026",
       "end": "Mar 2026",
       "responsibilities": [
-        "Built a customer support assistant that handled private Messenger conversations and public Facebook comments.",
-        "Connected the Facebook Graph API to a FastAPI service to receive questions and send replies.",
-        "Implemented retrieval-augmented generation (RAG) by searching PostgreSQL with pgvector and passing relevant context to Gemini to draft each answer."
+        "Built a FastAPI service that received messages and comments through the Facebook Graph API and sent replies back to customers.",
+        "Implemented vector similarity search with pgvector in PostgreSQL to retrieve support content relevant to each question.",
+        "Connected the retrieval service to the Gemini API so the assistant could draft answers using that content."
       ],
       "technologies": [
         "FastAPI",
@@ -101,26 +101,12 @@
       "Facebook Graph API",
       "Webhooks"
     ],
-    "Generative AI": [
-      "LLMs",
-      "RAG",
-      "LangChain",
-      "Gemini API",
-      "OpenAI API"
-    ],
     "Data & search": [
       "PostgreSQL",
       "SQL Server",
       "pgvector",
       "FAISS",
       "ChromaDB"
-    ],
-    "Machine learning": [
-      "Deep learning",
-      "Computer vision",
-      "TensorFlow",
-      "scikit-learn",
-      "OpenCV"
     ],
     "Background jobs": [
       "Redis",
@@ -130,6 +116,20 @@
     "Development": [
       "Git",
       "Docker"
+    ],
+    "Generative AI": [
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "Gemini API",
+      "OpenAI API"
+    ],
+    "Machine learning": [
+      "Deep learning",
+      "Computer vision",
+      "TensorFlow",
+      "scikit-learn",
+      "OpenCV"
     ]
   },
   "projects": [
@@ -137,7 +137,7 @@
       "id": "forsaty",
       "name": "Forsaty",
       "period": "Team lead · May 2026",
-      "summary": "I led the team behind Forsaty, an internship platform connecting students, universities and employers. We earned an A+ for our graduation project.",
+      "summary": "I led the team that built Forsaty, an internship platform connecting students, universities and employers. Our graduation project earned an A+.",
       "technologies": [
         "FastAPI",
         "RAG",
@@ -149,7 +149,7 @@
       ],
       "message": "Meet Forsaty!",
       "highlights": [
-        "Built backend services with FastAPI, ASP.NET Core and SQL Server to support the internship platform.",
+        "Developed backend services with FastAPI, ASP.NET Core and SQL Server to support student profiles and internship matching.",
         "Combined CV parsing and GitHub analysis to build candidate profiles and generate personalized internship recommendations with a language model.",
         "Implemented mock interviews and candidate ranking using retrieval-augmented generation (RAG), LangChain, FAISS and ChromaDB."
       ],
@@ -222,8 +222,8 @@
   },
   "seo": {
     "alternateName": "Ahmad Ashraf",
-    "title": "Ahmad Ashraf Galal | Backend & AI Engineer in Cairo",
-    "description": "Ahmad Ashraf Galal builds Python APIs for payments at neQabty and AI tools for internship matching and customer support. Explore his work and contact him.",
+    "title": "Ahmad Ashraf Galal | Python Backend Engineer in Cairo",
+    "description": "Ahmad Ashraf Galal builds Python APIs for payments and digital wallets at neQabty. Explore his work with Django, PostgreSQL, FastAPI and applied AI.",
     "topics": [
       "Python",
       "Django REST Framework",
