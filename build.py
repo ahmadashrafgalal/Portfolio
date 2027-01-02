@@ -141,7 +141,7 @@ def render(d):
 <div class="phrase"><h2 class="tagline">{start} <span class="journey">{question} {join} <em>{answer}</em>"""
     values = {k: e(p[k]) for k in ("name", "pitch", "location", "cv", "timezone")}
     values.update({k: link(c[k]) for k in ("github", "linkedin", "whatsapp")})
-    values.update(email=e(c["email"]), message=e(c["message"]), contactLine=e(d["messages"]["contact"]),
+    values.update(base=e(BASE), email=e(c["email"]), message=e(c["message"]), contactLine=e(d["messages"]["contact"]),
                   intro=intro, sections=sections(d), head=head(d))
     return re.sub(r"{{(\w+)}}", lambda m: values[m[1]], read("templates/home.html"))
 
@@ -158,7 +158,17 @@ def build():
     for file in assets[9:]:
         if not re.fullmatch(r"(images/)?[\w .-]+\.(pdf|svg|png|jpe?g|webp)", file):
             raise ValueError(f"Invalid asset path: {file}")
+    assets.extend(["favicon.ico", "apple-touch-icon.png", "icon-192.png", "icon-512.png"])
+    manifest = {
+        "name": d["profile"]["name"],
+        "short_name": d["seo"].get("alternateName") or d["profile"]["name"],
+        "start_url": "/", "scope": "/", "display": "browser",
+        "theme_color": "#f6f3ec", "background_color": "#f6f3ec",
+        "icons": [{"src": f"/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"}
+                  for n in (192, 512)],
+    }
     OUT.mkdir(exist_ok=True)
+    (OUT / "site.webmanifest").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     for file in assets:
         (OUT / file).parent.mkdir(exist_ok=True)
         shutil.copyfile(ROOT / file, OUT / file)
